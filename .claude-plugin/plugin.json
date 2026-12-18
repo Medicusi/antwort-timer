@@ -1,0 +1,1 @@
+{ "name": "antwort-timer", "version": "0.3.0", "description": "Ein Comic-Wecker neben dem Chat: zählt Claudes geschätzte Restzeit herunter, wird gelb, orange, rot oder grün je nach Status, langweilt sich, wenn er nichts zu tun hat, und zeigt farbig, wie viel der Chat verbraucht", "types": "./types/index.d.ts" }

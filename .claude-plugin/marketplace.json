@@ -1,0 +1,5 @@
+{
+  "name": "eigene-mods",
+  "owner": { "name": "Kai" },
+  "plugins": [{ "name": "antwort-timer", "source": "./" }]
+}

@@ -7,7 +7,7 @@ Ein Comic-Wecker neben dem Chat in Claude Code. Er zählt Claudes geschätzte Re
 In einem Terminal mit Claude Code:
 
 ```
-/plugin install antwort-timer --marketplace OWNER/antwort-timer
+/plugin install antwort-timer --marketplace Medicusi/antwort-timer
 ```
 
 Frage „Add marketplace?“ mit `y` bestätigen, dann einen Bereich wählen (Enter = für dich).
@@ -15,10 +15,10 @@ Frage „Add marketplace?“ mit `y` bestätigen, dann einen Bereich wählen (En
 Aus einer Shell:
 
 ```
-claude plugin install antwort-timer --marketplace OWNER/antwort-timer
+claude plugin install antwort-timer --marketplace Medicusi/antwort-timer
 ```
 
-In der Desktop-App: neben dem Eingabefeld auf **+** klicken, dann **Plugins**, unter **Add marketplace** `OWNER/antwort-timer` eintragen und danach **Add plugin** wählen.
+In der Desktop-App: neben dem Eingabefeld auf **+** klicken, dann **Plugins**, unter **Add marketplace** `Medicusi/antwort-timer` eintragen und danach **Add plugin** wählen.
 
 ## Benutzen
 
